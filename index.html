@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz interativo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Quiz de Conhecimentos</h1>
+        <div id="container-questoes">
+            <p id="pergunta">Uma pergunta</p>
+            <div id="opcoes">
+          <button>Botão 01</button>
+          <button>Botão 02</button>
+          <button>Botão 03</button>
+          <button>Botão 04</button>
+        </div>
+        <button>Botão 05</button>
+        </div>
+        <div id="container-resultados" class="escondido">
+            <h2>🎉 Resultado!</h2>
+            <p>Você acertou 2 de 4 perguntas!</p>
+            <h3>🏆 Ranking Local!</h3>
+            <ul id="ranking">
+                <li>Tentativa 1: 0 pontos</li>
+            </ul>
+           
+            <button id="reiniciar">Reiniciar Quiz</button>
+        </div>
+      </div>
+      <script src="./script.js"></script>
+</body>
+</html>
